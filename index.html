@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raziel, ingeniero de software</title>
+<meta name="claude:search" content="Página personal de presentación de un ingeniero de software full stack. Muestra su trayectoria como un plano de línea de transporte con estaciones, su experiencia, formación, conocimientos técnicos, habilidades blandas y contacto. Estilo portfolio o currículum web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion: a personal page that introduces a professional, confident and calm
+   IDEA a transit line map: the career is one route, every milestone a station, "today" the train
+   PICTURE the route diagram across the first screen, stations from university to Santex to today
+   COLOUR deep green ground, white, lime-white line, coral for the current position
+   TYPE Inter Tight 700 for titles + Inter for text
+   LAYOUT laptop: title row, then the full-width route; phone: title, vertical route, then sections */
+:root{color-scheme:light dark;--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--bg:light-dark(#ffffff,#0c1614);--ink:light-dark(#10201d,#e8f0ee);--mute:light-dark(#4d615c,#9fb3ae);--line:light-dark(#d5e2de,#22332f);--soft:light-dark(#eef6f2,#12211e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:20px}
+h3{font-size:20px;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.sup{text-decoration:underline dotted var(--coral) 2px;text-underline-offset:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;border-bottom:1px solid #ffffff22}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:"Inter Tight";font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;padding:8px 0;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--g);color:#fff}
+.hero .top{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero h1{font-size:clamp(38px,5.4vw,64px)}
+.hero h1 span{display:block;color:var(--lime)}
+.hero p{font-size:17px;color:#d9ebe5}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--lime)}
+.btn.p{background:var(--lime);color:var(--g)}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.route{margin-top:clamp(28px,4vw,48px);position:relative}
+.fig{position:relative;height:250px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:Inter,sans-serif}
+.note{font-size:13px;color:#b9d3cb;margin-top:10px}
+.note .sup{color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.job{border-left:4px solid var(--g);padding-left:20px}
+:root[data-theme=dark] .job{border-color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .job{border-color:var(--lime)}}
+.meta{color:var(--mute);font-size:15px;margin:6px 0 14px}
+ul.dots{margin:0;padding-left:20px}
+ul.dots li{margin-bottom:8px;max-width:66ch}
+.alt{background:var(--soft)}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.grp{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.grp h3{font-size:17px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.grp h3 i{width:14px;height:14px;border-radius:50%;border:3px solid var(--c);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:4px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
+.soft{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px}
+.soft div{border-top:2px solid var(--ink);padding-top:14px}
+.soft p{color:var(--mute);margin:8px 0 0}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.proj article{border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.proj p{color:var(--mute);margin:0}
+.contact{background:var(--g);color:#fff}
+.contact .two{align-items:center}
+.contact p{color:#d9ebe5}
+.links{display:grid;gap:10px}
+.links div{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;align-items:center;gap:4px 16px;min-height:64px;padding:10px 0;border-bottom:1px solid #ffffff30}
+.links a{color:#fff}
+.links span{color:#b9d3cb}
+.links strong{overflow-wrap:anywhere}
+.copy{background:none;color:var(--lime);border:1px solid var(--lime);border-radius:999px;font:600 14px Inter;min-height:36px;padding:0 14px;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+footer{background:var(--g);color:#b9d3cb;font-size:14px;border-top:1px solid #ffffff22}
+footer .in{padding:20px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:820px){.hero .top,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a{font-size:14px}.fig{height:430px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.train{animation:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Secciones"><div class="in">
+  <b>Raziel Gaitán</b>
+  <a href="#experiencia">Experiencia</a>
+  <a href="#conocimientos">Conocimientos</a>
+  <a href="#habilidades">Habilidades</a>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#contacto">Contacto</a>
+</div></nav>
+
+<header class="hero band"><div class="in">
+  <div class="top">
+    <div>
+      <h1>Raziel</h1>
+      <p style="margin-top:18px">¡Hola! Soy ingeniero en software y hace más de cuatro años que trabajo en el rubro IT. Me gusta hacerme cargo de un proyecto completo, lo que ves en pantalla y también lo que pasa por detrás para que todo funcione. Si buscás a alguien que entienda el problema, que use la IA como aliada para entregar más rápido sin perder calidad y con quien sea fácil trabajar en equipo, charlemos.</p>
+      <div class="cta">
+        <a class="btn p" href="#contacto">Hablemos de tu proyecto</a>
+        <a class="btn" href="#experiencia">Ver experiencia</a>
+      </div>
+    </div>
+  </div>
+  <div class="route">
+    <div class="fig" id="map" role="img" aria-label="Recorrido profesional: ingreso a Santex como desarrollador full stack en 2022, título de Ingeniero en Software en la Universidad Siglo 21 en 2026, y hoy con más de cuatro años de experiencia"><svg id="svg"></svg></div>
+  </div>
+</div></header>
+
+<section class="band" id="experiencia"><div class="in">
+  <h2>Experiencia y formación</h2>
+  <div class="two">
+    <div class="job">
+      <h3>Desarrollador web full stack, Santex</h3>
+      <p class="meta">2022 a hoy · más de 4 años</p>
+      <ul class="dots">
+        <li>Desarrollo de funcionalidades completas, del diseño de la API a la interfaz de usuario, para clientes.</li>
+        <li>Mantenimiento y evolución de aplicaciones en producción: corrección de errores, refactorización y mejoras de rendimiento.</li>
+        <li>Trabajo en equipos ágiles con revisiones de código, estimaciones y entregas iterativas.</li>
+        <li>Comunicación directa con producto y diseño para convertir requisitos en soluciones concretas.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Ingeniero en Software, Universidad Siglo 21</h3>
+      <p class="meta">Título de grado · egresado en 2026</p>
+      <ul class="dots">
+        <li>Formación en ingeniería de requisitos, arquitectura y diseño de sistemas.</li>
+        <li>Bases sólidas en algoritmos, estructuras de datos, bases de datos y redes.</li>
+        <li>Gestión de proyectos de software, calidad y metodologías de desarrollo.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="conocimientos"><div class="in">
+  <h2>Conocimientos técnicos</h2>
+  <div class="stack" id="stack"></div>
+</div></section>
+
+<section class="band" id="habilidades"><div class="in">
+  <h2>Habilidades blandas</h2>
+  <div class="soft" id="soft"></div>
+</div></section>
+
+<section class="band alt" id="proyectos"><div class="in">
+  <h2>Tipos de proyecto en los que aporto</h2>
+  <div class="proj" id="proj"></div>
+</div></section>
+
+<section class="band contact" id="contacto"><div class="in two">
+  <div>
+    <h2>¿Tenés un proyecto en mente?</h2>
+    <p>Estoy abierto a nuevos desafíos. Escribime y coordinamos una charla.</p>
+  </div>
+  <div class="links" id="links"></div>
+</div></section>
+
+<footer><div class="in"><span>Raziel Gaitán · Ingeniero en Software</span><span>Córdoba, Argentina</span></div></footer>
+
+<script>
+{
+const stack=[
+  {t:"Frontend",c:"#00a862",i:["JavaScript","TypeScript","React","Angular","HTML y CSS","Diseño responsive"]},
+  {t:"Backend",c:"#0b6bcb",i:["Java","Node.js","Express","APIs REST","GraphQL","Python"]},
+  {t:"Datos",c:"#ff6f59",i:["PostgreSQL","MySQL","MongoDB","Modelado de datos"]},
+  {t:"Herramientas y prácticas",c:"#8a6d00",i:["Git","Docker","CI/CD","Testing","Scrum","AWS"]},
+  {t:"Seguridad",c:"#c1121f",i:["OWASP Top 10","Autenticación y autorización","OAuth 2.0 y JWT","Cifrado y HTTPS","Validación de datos","Manejo seguro de secretos"]},
+  {t:"IA aplicada al desarrollo",c:"#7a3fd1",i:["Claude Code","APIs de LLM","Prompt engineering","RAG","MCP"]}
+];
+const soft=[
+  ["Comunicación clara","Explico decisiones técnicas en términos de negocio y escucho antes de proponer."],
+  ["Trabajo en equipo","Reviso código con respeto, comparto lo que sé y pido ayuda a tiempo."],
+  ["Resolución de problemas","Descompongo problemas grandes en pasos verificables y busco la causa, no el parche."],
+  ["Aprendizaje continuo","Me adapto a nuevos stacks y dominios de cliente con rapidez."],
+  ["Responsabilidad","Me comprometo con fechas realistas y aviso temprano cuando algo cambia."],
+  ["Autonomía","Avanzo con criterio propio en equipos remotos y distribuidos."]
+];
+const proj=[
+  ["Plataforma web para clientes","Aplicación con autenticación, paneles por rol y API propia, del prototipo a producción."],
+  ["Integraciones entre sistemas","Conexión con servicios de terceros y pagos mediante APIs, con manejo de errores y registros."],
+  ["Modernización de sistemas","Migración de código heredado a un stack actual, con pruebas y sin cortar el servicio."],
+  ["Funcionalidades con inteligencia artificial","Asistentes, búsqueda inteligente sobre documentos y automatizaciones con modelos de lenguaje, integrados a productos que ya existen."]
+];
+const links=[["Email","ivangaitan.kp@gmail.com",1],["LinkedIn","linkedin.com/in/raziel-ivan-gaitan",1,"https://www.linkedin.com/in/raziel-ivan-gaitan"],["GitHub","github.com/razielgaitan",1,"https://github.com/razielgaitan"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("stack").innerHTML=stack.map(g=>`<div class="grp" style="--c:${g.c}"><h3><i></i>${esc(g.t)}</h3><div class="chips">${g.i.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>`).join("");
+document.getElementById("soft").innerHTML=soft.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
+document.getElementById("proj").innerHTML=proj.map(([h,p])=>`<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("");
+const L=document.getElementById("links");
+L.innerHTML=links.map(([k,v,ok,u],n)=>`<div><span>${esc(k)}</span><strong${ok?"":' class="sup"'}>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(v)}</a>`:esc(v)}</strong>${n===0?'<button class="copy" id="copyMail" type="button">Copiar email</button>':''}</div>`).join("");
+const cb=document.getElementById("copyMail");
+cb.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(links[0][1]);cb.textContent="Copiado"}catch(e){cb.textContent="No se pudo copiar"}setTimeout(()=>cb.textContent="Copiar email",2000)});
+
+const st=[
+  {y:"2022",n:"Ingreso a Santex",d:"Desarrollador full stack"},
+  {y:"En el camino",n:"Proyectos de punta a punta",d:"Lo que se ve y lo que funciona detrás"},
+  {y:"2026",n:"Ingeniero en Software",d:"Universidad Siglo 21"},
+  {y:"Hoy",n:"4+ años en Santex",d:"Abierto a nuevos proyectos",now:1}
+];
+const s=document.getElementById("svg"),box=document.getElementById("map");
+const draw=()=>{
+  const W=box.clientWidth,H=box.clientHeight,v=W<600;
+  const lime="#e6f5c8",coral="#ff6f59",g="#00463c";
+  let o="";
+  if(!v){
+    const m=70,y=H*0.46,x0=m,x1=W-m,step=(x1-x0)/(st.length-1);
+    o+=`<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#ffffff22" stroke-width="2" stroke-dasharray="4 8"/>`;
+    o+=`<line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" stroke="${lime}" stroke-width="14" stroke-linecap="round"/>`;
+    st.forEach((p,i)=>{
+      const x=x0+i*step,up=i%2===0,ty=up?y-44:y+56;
+      const anc=i===0?"start":i===st.length-1?"end":"middle",tx=i===0?x-14:i===st.length-1?x+14:x;
+      o+=`<circle cx="${x}" cy="${y}" r="${p.now?18:14}" fill="${p.now?coral:g}" stroke="${p.now?"#fff":lime}" stroke-width="5"/>`;
+      o+=`<text x="${tx}" y="${up?ty-26:ty}" text-anchor="${anc}" fill="${p.now?coral:lime}" font-size="14" font-weight="600"${p.sup?' text-decoration="underline"':''}>${esc(p.y)}</text>`;
+      o+=`<text x="${tx}" y="${up?ty-4:ty+22}" text-anchor="${anc}" fill="#fff" font-size="18" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${esc(p.n)}</text>`;
+      o+=`<text x="${tx}" y="${up?ty+16:ty+42}" text-anchor="${anc}" fill="#cfe3dc" font-size="14">${esc(p.d)}</text>`;
+    });
+    o+=`<circle class="train" r="7" cy="${y}" fill="#fff"><animate attributeName="cx" values="${x0};${x1}" dur="5s" fill="freeze"/></circle>`;
+  }else{
+    const x=30,y0=26,y1=H-34,step=(y1-y0)/(st.length-1);
+    o+=`<line x1="${x}" y1="${y0}" x2="${x}" y2="${y1}" stroke="${lime}" stroke-width="12" stroke-linecap="round"/>`;
+    st.forEach((p,i)=>{
+      const y=y0+i*step;
+      o+=`<circle cx="${x}" cy="${y}" r="${p.now?15:12}" fill="${p.now?coral:g}" stroke="${p.now?"#fff":lime}" stroke-width="4"/>`;
+      o+=`<text x="${x+32}" y="${y-18}" fill="${p.now?coral:lime}" font-size="13" font-weight="600">${esc(p.y)}</text>`;
+      o+=`<text x="${x+32}" y="${y+4}" fill="#fff" font-size="17" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${esc(p.n)}</text>`;
+      o+=`<text x="${x+32}" y="${y+24}" fill="#cfe3dc" font-size="14">${esc(p.d)}</text>`;
+    });
+  }
+  s.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>
